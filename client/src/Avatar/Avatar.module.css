@@ -1,0 +1,15 @@
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+.avatarBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
